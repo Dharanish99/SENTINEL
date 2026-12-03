@@ -1,5 +1,7 @@
 # SENTINEL - SpoofGuard Dialer
 
+[**Project and demo guide**](docs/PROJECT_GUIDE.md)
+
 A secure, custom Android Dialer replacement application built with Jetpack Compose and Android Telecom API (`InCallService`). Features native in-call management, automated call bridging/merging (SpoofGuard) for call authentication and security, and programmatic DTMF tone injection.
 
 ---
@@ -69,3 +71,5 @@ The project is structured into modular components:
 ## 📄 Documentation
 
 For in-depth architectural and sequence details, check out [`SpoofGuardDialer_Docs.md`](SpoofGuardDialer_Docs.md).
+
+Dharanish built SENTINEL as a solo project. See the guide for the reviewed Android scope.
